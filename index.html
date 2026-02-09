@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calc-card">
+        <div class="innerBox">
+
+            <div class="resultBox">0</div>
+
+            <div class="btnsBox">
+                <div class="btn" onclick="handleClickNumber(7)">7</div>
+                <div class="btn" onclick="handleClickNumber(8)">8</div>
+                <div class="btn" onclick="handleClickNumber(9)">9</div>
+                <div class="btn operator" id="mult">*</div>
+
+                <div class="btn" onclick="handleClickNumber(4)">4</div>
+                <div class="btn" onclick="handleClickNumber(5)">5</div>
+                <div class="btn" onclick="handleClickNumber(6)">6</div>
+                <div class="btn operator" id="division">/</div>
+
+                <div class="btn" onclick="handleClickNumber(1)">1</div>
+                <div class="btn" onclick="handleClickNumber(2)">2</div>
+                <div class="btn" onclick="handleClickNumber(3)">3</div>
+                <div class="btn operator" id="minus">-</div>
+
+                <div class="btn" onclick="handleClickNumber(0)">0</div>
+                <div class="btn"id="CC">CC</div>
+                <div class="btn" id="equals">=</div>
+                <div class="btn operator" id="plus">+</div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
